@@ -42,7 +42,6 @@ export function pandas2array(data_obj) {
         );
         data.push(datum);
     }
-
     return data;
 }
 
